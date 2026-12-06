@@ -2,21 +2,21 @@ Origin: Kibitz
 Label: Kibitz
 Suite: stable
 Codename: stable
-Date: Sun, 06 Dec 2026 21:05:07 GMT
+Date: Sun, 06 Dec 2026 21:28:17 GMT
 Architectures: amd64 arm64
 Components: main
 MD5Sum:
- d8b4a151da5f0e85bb0af5e8b4ea728c       1661 main/binary-amd64/Packages
- 134b31db3e8a70b5d99c326843827145        697 main/binary-amd64/Packages.gz
- b8dba72435b747fa4162504b2de58849       1661 main/binary-arm64/Packages
- 82b308ce9a5adf61e30efb67045046e6        696 main/binary-arm64/Packages.gz
+ 82bd05b2c756115585f3088415e3a084       1661 main/binary-amd64/Packages
+ 33e1f9ff79775222083b32e374a2de0d        696 main/binary-amd64/Packages.gz
+ db9e48b5e034af667282aabb885c3bd3       1661 main/binary-arm64/Packages
+ 573881f52b40894b41acb80ad66b80ba        694 main/binary-arm64/Packages.gz
 SHA1:
- 09bad0ffe69e8ee682b6ea7ac05451c7f30daf2e       1661 main/binary-amd64/Packages
- d25bf8b1508d11daf07a26d3edfd3177096f9a90        697 main/binary-amd64/Packages.gz
- 15b5630fa4df248d9c2253833c5c738f6a352663       1661 main/binary-arm64/Packages
- fd212189083d9ecb80eb7edffbf17f91bfabfb15        696 main/binary-arm64/Packages.gz
+ 19b5ccc1a1cf5426f9ac0baf3a4b0f9f6a49a01b       1661 main/binary-amd64/Packages
+ d392fc2274cb87f66449e5d1dc7350f91a32925c        696 main/binary-amd64/Packages.gz
+ 26a9784bf652247eabed8821c6d03994147d7ac4       1661 main/binary-arm64/Packages
+ fe537c3ee8f29a11beee2d24209e4c289a5fbb2a        694 main/binary-arm64/Packages.gz
 SHA256:
- 7eaf74ed9a612fd1824d9e540616412c9cc54bb4702d2b1beb1943c600ac4f59       1661 main/binary-amd64/Packages
- d4cdd5dda25167763d94b3c5a02104a2b1ee223f4ccc24ff2e2b33cb1cf69dbc        697 main/binary-amd64/Packages.gz
- 966344e51d6dc8e4bac11b7bcc31d8d17d5ade9093defa67f8e2e272c6b52053       1661 main/binary-arm64/Packages
- 8750232beb1eb49253d867df3f275920f6e3986831619ad8386ec760dba1f364        696 main/binary-arm64/Packages.gz
+ aeab59e61d175fee7b2bf12812562cbff3d8aa84313e55b4be8d7bfd634553b8       1661 main/binary-amd64/Packages
+ 58447637975401b9fbceeadd279b77d4676c2e6479d8be9063201bbbc4cd789e        696 main/binary-amd64/Packages.gz
+ f57cf4fabd4d48defefc320a6483114c73830f96d4aff25ba57d36685ffe7794       1661 main/binary-arm64/Packages
+ 7f52c001f572d6237a96fc6e7716ce82bd286b9ac24d4a71904b603e8a4051f2        694 main/binary-arm64/Packages.gz
