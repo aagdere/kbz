@@ -1,17 +1,5 @@
 [
   {
-    "path": "pool/main/k/kbz/kbz_0.1.7243_amd64.deb",
-    "url": "https://github.com/aagdere/kbz/releases/download/v0.1.7243/kbz_0.1.7243_amd64.deb",
-    "sha256": "6ae41366fd9f45adab35a7a32c2f19808ebe8515f836655120d4207617d1069f",
-    "size": 118837400
-  },
-  {
-    "path": "pool/main/k/kbz/kbz_0.1.7243_arm64.deb",
-    "url": "https://github.com/aagdere/kbz/releases/download/v0.1.7243/kbz_0.1.7243_arm64.deb",
-    "sha256": "65e3915bd0287a502301b7bbfe152204047b9d9ac0b6d25d51ac6b745c1ec412",
-    "size": 115414308
-  },
-  {
     "path": "pool/main/k/kbz/kbz_0.1.7250_amd64.deb",
     "url": "https://github.com/aagdere/kbz/releases/download/v0.1.7250/kbz_0.1.7250_amd64.deb",
     "sha256": "2c1173949f320e12237ef5f4283b3d1155f617eb9aa0ecd465e0cd46669b26d9",
@@ -22,5 +10,17 @@
     "url": "https://github.com/aagdere/kbz/releases/download/v0.1.7250/kbz_0.1.7250_arm64.deb",
     "sha256": "e050002ee705fb8c3db180b4d2ba6c5e29b2e192fac1f1e263a14b710c2f9c71",
     "size": 115418628
+  },
+  {
+    "path": "pool/main/k/kbz/kbz_0.1.7255_amd64.deb",
+    "url": "https://github.com/aagdere/kbz/releases/download/v0.1.7255/kbz_0.1.7255_amd64.deb",
+    "sha256": "48da6065b48fec8e66a00f266a250eb34684221446c08e749d120bb355d383bf",
+    "size": 118874740
+  },
+  {
+    "path": "pool/main/k/kbz/kbz_0.1.7255_arm64.deb",
+    "url": "https://github.com/aagdere/kbz/releases/download/v0.1.7255/kbz_0.1.7255_arm64.deb",
+    "sha256": "9046f13bc09de11c33caa8ebeaf85f395b64bd46bd9c487fc304a3eb2c3e0bcf",
+    "size": 115412752
   }
 ]
