@@ -5,37 +5,37 @@ Origin: Kibitz
 Label: Kibitz
 Suite: stable
 Codename: stable
-Date: Tue, 22 Dec 2026 11:39:30 GMT
+Date: Tue, 22 Dec 2026 11:49:56 GMT
 Architectures: amd64 arm64
 Components: main
 MD5Sum:
- bfd7bd7ee694db5890016ea0481e28bd       1661 main/binary-amd64/Packages
- 2945e8bf5c3868935b09e7e1791e8dab        698 main/binary-amd64/Packages.gz
- 9ef16ffc3b1ed22c513884073d813eb6       1661 main/binary-arm64/Packages
- d7d3b1c354a3cf12efb0dc0e264db06c        697 main/binary-arm64/Packages.gz
+ b9b2c1dfbfdc20d117dd8b4c3b8669bc       1661 main/binary-amd64/Packages
+ e3360be542bf029d10d6eb626c3ea093        698 main/binary-amd64/Packages.gz
+ 13268b6c5620e285a0bfa695b837106a       1661 main/binary-arm64/Packages
+ 5206083e1b256bfd96e662e8402f012a        697 main/binary-arm64/Packages.gz
 SHA1:
- 229cd6ed2d8f81f4fdec8912188f757421943256       1661 main/binary-amd64/Packages
- f27366ca7af10931a0fa653c8a2d3c5f0a7359f1        698 main/binary-amd64/Packages.gz
- 1f5e38213f8b1b5fb3fa878b3d3c8d93c93c4562       1661 main/binary-arm64/Packages
- 2bc2a1d8bf148e534e72219600a96e37b21e1ecc        697 main/binary-arm64/Packages.gz
+ fcb65c9ab1eb441d28033cd507b2493fcc6089fb       1661 main/binary-amd64/Packages
+ 52f8758cb18c1928d7139e1ed8d7bbf6618725d8        698 main/binary-amd64/Packages.gz
+ 457011e8430dd370258bda9704b9963bcb939ddb       1661 main/binary-arm64/Packages
+ 9fa1283d812a37bcd338cfa618300cf06ec68215        697 main/binary-arm64/Packages.gz
 SHA256:
- 2dece90e3087f172b765f22e99c4e88302572e6d76098afff407cd387d2b11d3       1661 main/binary-amd64/Packages
- 96730e0a70cf8b8dbc642d985529e3aff3b287b19afa7e8ed76c429e9d1216de        698 main/binary-amd64/Packages.gz
- bca81211c97caa7c99c68c72c77eb08bd737f8b41aa080dfa968f5a6bb361618       1661 main/binary-arm64/Packages
- 1f889af9ba358121b98c93f307de3e9c7b5f7d3788ca7940cd93eac38f339d03        697 main/binary-arm64/Packages.gz
+ 1a07ac5babc44d1858811415a023c3bab3bb6f0ada5d1fd9ee79422dc6dd4611       1661 main/binary-amd64/Packages
+ 232fa42722bb7252ce51908ea1426a027fb5075028f60d0747c2e72181a88430        698 main/binary-amd64/Packages.gz
+ bd266c18058b976b95fa5a7ec900067033909fdfc4562354a71e99c0f10e459f       1661 main/binary-arm64/Packages
+ 6f5750a3dba131372f305a95ccc15e86bd2a14bff06ca8813084ae57a8a82d6e        697 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE06wXG62f2xeMaUjRpieRfcE8wNYFAmsqYXIACgkQpieRfcE8
-wNY24Q/+N+GAmioP4sUUz5iuhZHxgIAoxMRXwUnnXMM/lAmfi233rVYqUicp7eF8
-dbb104+uY5LcE7gf0BljYamzehpN6Si3wZtNrK1ar4OPoHcR6rfE+dJ6pxun9iic
-/BaEKbhnNsvLJHU1DQBDlgwkXUV96WPOnPZtMEqqLeEzbxZbcaRPw+mSN/pxpQLd
-dHxqkIwjtwCtgyX8/ABuYepuuBAZbLAqNpVZ4GFT4o3Q/YI2pqY8HHMPuaKoxpgQ
-v6EUSR1SlE+SPWoQ1rA11C0wOxr/wfCumQu8dG5780CN8fjXudZC9W0y+pBZgI0A
-0L5HudCzV4MGecIsuYPgysL9GHVl4+0qFyX/9/SQC8IgnLyX0JJnqO04CTDjOQ0z
-yXD+MQ7WngnEVnPpBz2M0odWhjgmbgGCyBnRnClfzvkDjGjDy2IPtazGc0wS1wky
-shRtTUU4ixUOTXAUfTGInRJB87gOutogkLaMAhH7T+oSK1s1RrOfc9iJ00czH8Wi
-69rL0vmxCJd55A8mC9SjV+yckHA3cEq1laHKkSFCKnDxBgtSvID/1hPyiyPTvjQt
-g3jP1aBx5f9crRfhQQCqCFBy02vaBVKxmn2ilBQOinpyOMrgsNpo10cCMqkFyfu7
-zBKJWWBBXGD5/HZcD7c4xROum2l341P+mi7He77tJeTDu0gazh4=
-=zn7s
+iQIzBAEBCgAdFiEE06wXG62f2xeMaUjRpieRfcE8wNYFAmsqY+QACgkQpieRfcE8
+wNabaQ/6A0dBPCkx805nNE6Rw0suhzQPFHpMGQ0WqRqAbFpEnH2CWb4cLOwW5Awe
+Y6oAzJpKhPm0nKkZwJrH79VJcxfR/bZG5D5njtqWTRbj/taZSAZBy5p+kHTftStS
+yzhCUGq0O41FSQdAetZTjySHYUE8+NT/lNzVKgnfrWXWX/Ndl5h6C06wgtXuy5uy
+/4v7UKrxel3I2kYruhCc0zN5MfJKY+VuAIJZqYCRovJkz51658WCOb5WoH26kX0i
+Aug5QBvo3BK2P84lrojCxZvu2HjHYkNHZlDXaZpaff7D2unCmOaRLbjeUUbK0avC
+IdNOkdpYgXR0ml3KdhHb7u1wCXRv0Y0q/5amXOGd4PtXqxTrDBqO31NrIJ1Cgxj9
+3DeF+nf42QIldfbPK1vyrq7nK5eRfFvgB8ggrzKh2zS6p5PG72qHSbf3EzRtyYy+
+4LQ7IJmv7NgRfuoRlDNh/CgRut22NU6dazbNP8Fq8kq8SnGSlDpDMRrUEFKr9S2L
+uHEQVOcOVh6O/N4cv/92TFYj8+3c8Y38E0Db0vD4WgkV08JvTg5OtBnoEA/op2/e
+kLP/D4LC8SuLhjBZOCJKDMYAs4VnnmR++JDPiWYSkvq5bmKRsxs4VbfnEWKnzx9s
+aarUvs7Ll0CYuuxNLZP2lzW2ApDzmUWP0VFNO0d9vriAj/gvE0w=
+=lWcP
 -----END PGP SIGNATURE-----
