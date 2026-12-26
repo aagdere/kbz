@@ -1,4 +1,26 @@
 Package: kbz
+Version: 0.1.9081
+Architecture: arm64
+Maintainer: Kibitz
+Installed-Size: 447369
+Depends: adduser, ca-certificates
+Recommends: git
+Suggests: tailscale, ffmpeg
+Section: devel
+Priority: optional
+Homepage: https://aagdere.github.io/kbz
+Description: Kibitz: run coding agents on your repositories, from your Mac, iPhone and devices
+ One package for every Kibitz machine. Choose what this one does with
+ `kbz setup`: run your Kibitz server, connect this device to your
+ Kibitz (the device helper, such as for a Pi KVM), or just use the apps.
+ The choice can be changed later without reinstalling.
+Filename: pool/main/k/kbz/kbz_0.1.9081_arm64.deb
+Size: 116749732
+MD5sum: e7a0c2468d1fd90671c5e7947c8317b6
+SHA1: 7050288141d30a67a4dbefba6f5eb52098290b8c
+SHA256: 49ed40f01da84fec7873f53287056ae85e7e2dfb1319eec12df7de62eaf4b3dc
+
+Package: kbz
 Version: 0.1.9078
 Architecture: arm64
 Maintainer: Kibitz
@@ -19,25 +41,3 @@ Size: 116723440
 MD5sum: 5d8abd308362ec9f02b7dd55a864bed9
 SHA1: 6023f235e4b267d2085a82777ac6da195e7920f7
 SHA256: ccf1eb2e64da78493029620e4ee09847db81a5bee9a716738ab3578a39ead02f
-
-Package: kbz
-Version: 0.1.9077
-Architecture: arm64
-Maintainer: Kibitz
-Installed-Size: 447339
-Depends: adduser, ca-certificates
-Recommends: git
-Suggests: tailscale, ffmpeg
-Section: devel
-Priority: optional
-Homepage: https://aagdere.github.io/kbz
-Description: Kibitz: run coding agents on your repositories, from your Mac, iPhone and devices
- One package for every Kibitz machine. Choose what this one does with
- `kbz setup`: run your Kibitz server, connect this device to your
- Kibitz (the device helper, such as for a Pi KVM), or just use the apps.
- The choice can be changed later without reinstalling.
-Filename: pool/main/k/kbz/kbz_0.1.9077_arm64.deb
-Size: 116737592
-MD5sum: e785b4a76e09e130cb6f89d92fc00738
-SHA1: 775f55c05817d0b5807a1382c088fe7038504a88
-SHA256: 1faf46a93e02011413818d1a5bddaf177fb1775aab213bf46971b283009af615
