@@ -48,14 +48,21 @@ jobs:
           if [ -f apt/install ]; then cp apt/install "$site/"; fi
           jq -r '.[] | [.path, .url, .sha256] | @tsv' apt/pool.json | while IFS=$'\t' read -r path url sha; do
             mkdir -p "$site/$(dirname "$path")"
-            curl -fsSL --retry 3 "$url" -o "$site/$path"
-            echo "$sha  $site/$path" | sha256sum -c --quiet
+            # #5740: --retry alone gives up on a connection reset while receiving. Each try
+            # starts the file again, and only a file that matches its checksum joins the site.
+            part="$RUNNER_TEMP/download.part"
+            curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "$url" -o "$part" || { rm -f "$part"; exit 1; }
+            echo "$sha  $part" | sha256sum -c --quiet || { rm -f "$part"; exit 1; }
+            mv "$part" "$site/$path"
             echo "pool: $path"
           done
           du -sh "$site"
 
+      # named for the attempt (#5740): the release reruns a failed run once, and
+      # deploy-pages refuses a run that holds two artifacts of the name it deploys
       - uses: actions/upload-pages-artifact@v4
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: ${{ runner.temp }}/site
 
       # #2203: a Pages deployment can sit in "syncing_files" past deploy-pages'
@@ -65,10 +72,12 @@ jobs:
         uses: actions/deploy-pages@v4
         continue-on-error: true
         with:
+          artifact_name: github-pages-${{ github.run_attempt }}
           timeout: 720000
 
       - id: retry
         if: steps.first.outcome != 'success'
         uses: actions/deploy-pages@v4
         with:
+          artifact_name: github-pages-${{ github.run_attempt }}
           timeout: 900000
